@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./output.css">
+    <title>Shopping</title>
+</head>
+
+<body class="bg-gray-50">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 w-full z-50 bg-white shadow">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <h1 class="text-xl font-bold">My Store</h1>
+        <nav class="space-x-6 hidden md:block">
+            <a href="#" class="hover:text-blue-600">Home</a>
+            <a href="#" class="text-blue-600 font-semibold">Shopping</a>
+            <a href="#" class="hover:text-blue-600">Apple</a>
+            <a href="#" class="hover:text-blue-600">Samsung</a>
+            <a href="#" class="hover:text-blue-600">Cart</a>
+        </nav>
+    </div>
+</header>
+
+<!-- MAIN -->
+<main class="pt-24">
+
+<!-- HERO -->
+<section class="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+        <h2 class="text-3xl font-bold text-gray-900">
+            Latest Apple & Samsung Devices
+        </h2>
+        <p class="mt-4 text-gray-600">
+            Discover the newest smartphones, laptops, and accessories from Apple and Samsung with the best prices.
+        </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" class="rounded-lg">
+</section>
+
+<!-- PRODUCTS -->
+<section class="max-w-7xl mx-auto px-4 pb-16">
+    <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- iPhone 15 Pro -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+            <img src="https://images.unsplash.com/photo-1695048133142-1a20484bce71" class="h-56 w-full object-cover rounded-t-lg">
+            <div class="p-4">
+                <p>$999 <span class="line-through text-gray-400">$1099</span></p>
+                <h3 class="font-semibold text-lg">iPhone 15 Pro</h3>
+                <p class="text-sm text-gray-600 mt-2">A17 Pro chip, titanium design, 48MP camera.</p>
+                <div class="flex gap-2 mt-4">
+                    <button class="w-full bg-gray-200 py-2 rounded">Add</button>
+                    <button class="w-full bg-black text-white py-2 rounded">Buy</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MacBook Air -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" class="h-56 w-full object-cover rounded-t-lg">
+            <div class="p-4">
+                <p>$1199 <span class="line-through text-gray-400">$1299</span></p>
+                <h3 class="font-semibold text-lg">MacBook Air M2</h3>
+                <p class="text-sm text-gray-600 mt-2">Thin laptop with M2 chip and long battery.</p>
+                <div class="flex gap-2 mt-4">
+                    <button class="w-full bg-gray-200 py-2 rounded">Add</button>
+                    <button class="w-full bg-black text-white py-2 rounded">Buy</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- AirPods -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+            <img src="https://images.unsplash.com/photo-1606229365485-93a3b8ee0385" class="h-56 w-full object-cover rounded-t-lg">
+            <div class="p-4">
+                <p>$249 <span class="line-through text-gray-400">$299</span></p>
+                <h3 class="font-semibold text-lg">AirPods Pro</h3>
+                <p class="text-sm text-gray-600 mt-2">Noise cancellation and spatial audio.</p>
+                <div class="flex gap-2 mt-4">
+                    <button class="w-full bg-gray-200 py-2 rounded">Add</button>
+                    <button class="w-full bg-black text-white py-2 rounded">Buy</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Galaxy S24 Ultra -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+            <img src="https://images.unsplash.com/photo-1706377982013-8c1b4e9ac898" class="h-56 w-full object-cover rounded-t-lg">
+            <div class="p-4">
+                <p>$1199 <span class="line-through text-gray-400">$1299</span></p>
+                <h3 class="font-semibold text-lg">Galaxy S24 Ultra</h3>
+                <p class="text-sm text-gray-600 mt-2">200MP camera with S Pen support.</p>
+                <div class="flex gap-2 mt-4">
+                    <button class="w-full bg-gray-200 py-2 rounded">Add</button>
+                    <button class="w-full bg-black text-white py-2 rounded">Buy</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Galaxy Buds -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+            <img src="https://images.unsplash.com/photo-1620207418302-439b387441b0" class="h-56 w-full object-cover rounded-t-lg">
+            <div class="p-4">
+                <p>$199 <span class="line-through text-gray-400">$249</span></p>
+                <h3 class="font-semibold text-lg">Galaxy Buds2 Pro</h3>
+                <p class="text-sm text-gray-600 mt-2">Premium wireless earbuds with ANC.</p>
+                <div class="flex gap-2 mt-4">
+                    <button class="w-full bg-gray-200 py-2 rounded">Add</button>
+                    <button class="w-full bg-black text-white py-2 rounded">Buy</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Galaxy Watch -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b" class="h-56 w-full object-cover rounded-t-lg">
+            <div class="p-4">
+                <p>$299 <span class="line-through text-gray-400">$349</span></p>
+                <h3 class="font-semibold text-lg">Galaxy Watch 6</h3>
+                <p class="text-sm text-gray-600 mt-2">Smartwatch with health tracking.</p>
+                <div class="flex gap-2 mt-4">
+                    <button class="w-full bg-gray-200 py-2 rounded">Add</button>
+                    <button class="w-full bg-black text-white py-2 rounded">Buy</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-white border-t mt-10">
+    <div class="max-w-7xl mx-auto px-4 py-6 text-center text-gray-500">
+        © 2026 My Store. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>
